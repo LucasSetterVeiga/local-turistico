@@ -86,6 +86,8 @@ ul + img {
     padding-top: 48px;
 }
 
+img { display: block; max-width: 100%; height: auto; }
+
 #bottom-trace {
     padding-top: 40px;
 }
@@ -114,6 +116,10 @@ li::marker {
 
 .final {
     text-align: center;
+}
+
+footer {
+    padding-bottom: 48px;
 }
 
 
