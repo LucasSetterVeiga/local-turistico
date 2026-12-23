@@ -1,0 +1,120 @@
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+}
+:root {
+    background-color: #F5F4F0;
+    font-family: "Open Sans", sans-serif;
+    max-width: 1120px;
+    margin: auto;
+}
+
+div {
+    padding-top: 88px;
+    padding-bottom: 64px;
+}
+
+.headline {
+    color: #E1624F;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+h1, h2, h3 {
+    color: #1B1B1B;
+}
+
+h1, h2, h3, .headline {
+    font-weight: bold;
+}
+
+#subtitle {
+    font-style: italic;
+    text-align: center;
+    padding-top: 24px;
+}
+
+#about {
+    padding-bottom: 40px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #d9d9d9;
+}
+
+#temples {
+    padding-top: 64px;
+    padding-bottom: 64px;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.location {
+    padding: 4px;
+    padding-top: 20px;
+    
+}
+
+h3 {
+    font-size: 28px;
+}
+
+.headline, #subtitle, p {
+    font-size: 16px;
+}
+
+.list {
+    font-weight: bold;
+}
+
+li {
+    font-weight: bold;
+    list-style-position: inside;
+}
+
+ul + img {
+    padding-top: 48px;
+}
+
+#bottom-trace {
+    padding-top: 40px;
+}
+
+li::marker {
+    font-size: 0.75em;
+    color: #333;
+}
+.li1 {
+    color: #0C51A7;
+}
+
+.li2 {
+    color: #591B98;
+    
+}
+
+.li3 {
+    color: #E5245E;
+}
+
+.li4 {
+    color: #E95E10;
+    padding-bottom: 40px;
+}
+
+.final {
+    text-align: center;
+}
+
+
+
